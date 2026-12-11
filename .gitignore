@@ -1,0 +1,25 @@
+# База данных и пользовательские данные
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Секреты и настройки
+.streamlit/secrets.toml
+.env
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Временные файлы Jupyter
+.ipynb_checkpoints/
